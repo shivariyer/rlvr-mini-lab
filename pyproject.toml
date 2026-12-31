@@ -7,7 +7,9 @@ authors = [
     { name = "Shiva R. Iyer", email = "8555487+shivariyer@users.noreply.github.com" }
 ]
 requires-python = ">=3.12,<3.14"
-dependencies = []
+dependencies = [
+    "numpy>=2.6.0",
+]
 
 [project.scripts]
 rlvr-mini-lab = "rlvr_mini_lab:main"
@@ -15,3 +17,8 @@ rlvr-mini-lab = "rlvr_mini_lab:main"
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
